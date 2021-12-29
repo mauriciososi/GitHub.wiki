@@ -1,2 +1,0 @@
-
-Le but de ce micro-projet est juste d'essayer de démontrer ma familiarité avec certaines fonctionnalités et outils de développement dans iSeries, RPGLE, FreeFormat, SQLRPGLE et XML. Logiquement, l'extension de ce portefeuille est limitée, ce qui n'empêche pas que des doutes soient levés à l'avenir.
